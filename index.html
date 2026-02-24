@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aishwarya 🎂</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    overflow-x: hidden;
+}
+
+h1 {
+    font-size: 50px;
+    margin-top: 50px;
+    color: white;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #fff; }
+    to { text-shadow: 0 0 25px #ff00ff; }
+}
+
+.gallery {
+    margin-top: 30px;
+}
+
+.gallery img {
+    width: 200px;
+    height: 200px;
+    border-radius: 15px;
+    margin: 10px;
+    object-fit: cover;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    transition: transform 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.1);
+}
+
+.balloon {
+    position: absolute;
+    bottom: -150px;
+    width: 60px;
+    height: 80px;
+    border-radius: 50%;
+    animation: float 8s infinite ease-in;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(-110vh); }
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 18px;
+    border: none;
+    background-color: #ff4081;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    margin-top: 30px;
+}
+
+button:hover {
+    background-color: #e91e63;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎉 Happy Birthday Aishwarya 🎂</h1>
+
+<div class="gallery">
+    <!-- Replace these image links with Aishwarya's real photos -->
+    <img src="aish3.jpeg" alt="Photo 1">
+    <img src="aish1.jpeg" alt="Photo 2">
+    <img src="aish2.jpeg" alt="Photo 3">
+</div>
+
+<button onclick="showMessage()">Click for Surprise 💖</button>
+
+<script>
+function showMessage() {
+    alert("🎉 Happy Birthday Aishwarya! 💖 May all your dreams come true! 🎂");
+}
+
+// Create balloons
+const colors = ["red", "blue", "yellow", "green", "purple", "pink"];
+
+for (let i = 0; i < 20; i++) {
+    let balloon = document.createElement("div");
+    balloon.className = "balloon";
+    balloon.style.left = Math.random() * 100 + "vw";
+    balloon.style.background = colors[Math.floor(Math.random() * colors.length)];
+    balloon.style.animationDuration = (5 + Math.random() * 5) + "s";
+    document.body.appendChild(balloon);
+}
+</script>
+
+</body>
+</html>
